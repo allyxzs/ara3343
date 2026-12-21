@@ -1,0 +1,10 @@
+name: ara3343
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Symmetry & Tessellation Challenge Generator — generates deterministic tessellations challenges with score, time budget and a seed target (ARA 3343, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3343:
+    main: src/main.cr
